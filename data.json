@@ -1,0 +1,163 @@
+{
+  "league": {
+    "name": "My Madden Franchise League"
+  },
+  "currentWeek": 3,
+  "playoffSpots": 6,
+  "teams": [
+    {
+      "name": "City Crushers",
+      "coach": "CoachA",
+      "ovr": 84
+    },
+    {
+      "name": "Bayou Brawlers",
+      "coach": "CoachB",
+      "ovr": 79
+    },
+    {
+      "name": "Ironclad",
+      "coach": "CoachC",
+      "ovr": 76
+    },
+    {
+      "name": "Prairie Dogs",
+      "coach": "CoachD",
+      "ovr": 72
+    }
+  ],
+  "schedule": [
+    {
+      "week": 1,
+      "home": "City Crushers",
+      "away": "Bayou Brawlers",
+      "result": "City 28 - Bayou 17"
+    },
+    {
+      "week": 2,
+      "home": "Ironclad",
+      "away": "Prairie Dogs",
+      "result": "Ironclad 21 - Prairie 24"
+    },
+    {
+      "week": 3,
+      "home": "Prairie Dogs",
+      "away": "City Crushers"
+    }
+  ],
+  "standings": [
+    {
+      "team": "City Crushers",
+      "w": 2,
+      "l": 0,
+      "pct": "1.000"
+    },
+    {
+      "team": "Prairie Dogs",
+      "w": 1,
+      "l": 1,
+      "pct": ".500"
+    },
+    {
+      "team": "Ironclad",
+      "w": 1,
+      "l": 1,
+      "pct": ".500"
+    },
+    {
+      "team": "Bayou Brawlers",
+      "w": 0,
+      "l": 2,
+      "pct": ".000"
+    }
+  ],
+  "highlights": [],
+  "rules": "Default league rules:\\n1) Be on time for your game\\n2) No intentional fouls to injure\\n3) Trades must be approved by commish",
+  "challenges": [
+    {
+      "week": 1,
+      "title": "Make a Statement",
+      "desc": "Win your season opener by 10+ points and earn +2 attribute to any rookie."
+    },
+    {
+      "week": 2,
+      "title": "Feeding the Stars",
+      "desc": "Get 100+ yards with any ONE player (RB/WR/TE) and gain +1 overall to that player (non-dev)."
+    },
+    {
+      "week": 3,
+      "title": "Halftime Hero",
+      "desc": "If you're losing at halftime and come back to win, upgrade one normal dev player to STAR."
+    },
+    {
+      "week": 4,
+      "title": "Road Warrior",
+      "desc": "If you are the away team and win your game, choose any starter for a +2 to any rating (non-speed)."
+    },
+    {
+      "week": 5,
+      "title": "No Fly Zone",
+      "desc": "Hold your opponent to under 175 passing yards and upgrade one defensive player +1 OVR."
+    },
+    {
+      "week": 6,
+      "title": "Ground & Pound",
+      "desc": "Rush for 150+ yards as a team and earn +2 to your RB's Trucking or Break Tackle."
+    },
+    {
+      "week": 7,
+      "title": "High Efficiency",
+      "desc": "Score on every red zone trip and give any offensive player +3 to Awareness."
+    },
+    {
+      "week": 8,
+      "title": "Prime Time Lock-In",
+      "desc": "If your game is at night, win and allow 20 or fewer points. Reward: Upgrade one defender to STAR."
+    },
+    {
+      "week": 9,
+      "title": "Next Man Up",
+      "desc": "Start your backup QB for at least one full half AND win. Reward: Your backup QB gets +2 Throw Power OR +3 Short Accuracy."
+    },
+    {
+      "week": 10,
+      "title": "Turnover Takeover",
+      "desc": "Force 3+ turnovers. Reward: Any defensive player gets +2 Play Rec or +2 Hit Power."
+    },
+    {
+      "week": 11,
+      "title": "Spread Love",
+      "desc": "Throw a completion to 8 different players in a single game. Reward: One WR/TE gets +2 Catching."
+    },
+    {
+      "week": 12,
+      "title": "Thanksgiving Torch",
+      "desc": "Score 40+ points OR hold opponent under 14. Reward: Upgrade any rookie to STAR."
+    },
+    {
+      "week": 13,
+      "title": "Lucky 3rd Quarter",
+      "desc": "Win the 3rd quarter in scoring. Reward: +1 OVR to any player under 80."
+    },
+    {
+      "week": 14,
+      "title": "Clutch Mode",
+      "desc": "Win a one-score game (8 points or less). Reward: +2 Clutch attributes to any offensive player."
+    },
+    {
+      "week": 15,
+      "title": "Finish the Fight",
+      "desc": "Score 10+ points in the 4th quarter and win. Reward: Upgrade a defender's Tackle +3 or Pursuit +3."
+    },
+    {
+      "week": 16,
+      "title": "December Dominance",
+      "desc": "Hold opponent to 3 points or less in any full half. Reward: Upgrade a defensive player to STAR."
+    },
+    {
+      "week": 17,
+      "title": "Win & You're In",
+      "desc": "If your game has playoff implications and you win: +1 OVR to one offensive and one defensive player."
+    }
+  ]
+}
